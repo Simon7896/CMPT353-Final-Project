@@ -1,2 +1,103 @@
-**/data/*
+# Exclude large original datasets but allow sample data
+**/data/BC/*
+**/data/Calgary/*
+**/data/Edmonton/*
+**/data/Ottawa/*
+**/data/Quebec/*
+**/data/Toronto/*
+
+# Allow sample data directories to be committed
+!**/data/sample/
+!**/data/sample/**
+
+# Python cache
 **/__pycache__
+
+# Unused analysis files
+examine_files.py
+organize_traffic_data.py
+multi_city_analysis.py
+analysis.py
+
+# Generated plots in main directory (duplicates of report/figures/)
+*.png
+!report/figures/*.png
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.fdb_latexmk
+report/*.fls
+report/*.synctex.gz
+report/*.toc
+report/*.lof
+report/*.lot
+report/*.bbl
+report/*.blg
+report/*.nav
+report/*.snm
+report/*.vrb
+
+# Generated figures (keep source code, ignore generated plots)
+report/figures/*.png
+report/figures/*.pdf
+report/figures/*.jpg
+report/figures/*.jpeg
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+# Include sample data (but exclude original large datasets)
+!data/sample_*.csv
+
+# Include sample data (but exclude original large datasets)
+!data/sample_*.csv
+
+# Sample data exceptions - allow certain sample files to be committed
+!data/sample/
+!data/sample/**
+!data/sample_for_repo/
+!data/sample_for_repo/**
+!**/sample_raw/
+!**/sample_raw/**
+
+# But exclude generated sample directories from scripts (temporary)
+sample_data/
+test_sample*/
+pipeline_test/
+output/
+
+# Temporary directories and test outputs
+test_pipeline/
+results/
+results_sample/
+processed_sample/
+sample_data/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary analysis outputs in main directory
+bc_collision_driver_analysis.csv
+*.png
+!report/figures/*.png
+
+# Include sample raw data for testing (but exclude original large datasets)
+!data/sample_for_repo/Traffic_Collisions_LowerMainland.csv
+!data/sample_for_repo/*Active DL Count*.csv
