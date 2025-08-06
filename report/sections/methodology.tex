@@ -1,0 +1,38 @@
+\section{Data and Methods}
+
+\subsection{Data Sources}
+
+I combined two primary datasets:
+\begin{itemize}
+    \item \textbf{Traffic Collision Data}: Annual collision counts by municipality (2020-2024)
+    \item \textbf{Active Driver Licensing Data}: Annual active driver license counts by municipality from BC government records
+\end{itemize}
+
+Both datasets covered 20 Lower Mainland municipalities, providing complete coverage for the study period.
+
+\subsection{Data Processing}
+
+\textbf{Data Cleaning:} Municipality names were standardized across datasets to ensure consistent matching. I filtered data to focus exclusively on Lower Mainland municipalities and removed any incomplete records.
+
+\textbf{Rate Calculation:} To enable fair comparisons across municipalities of different sizes, I calculated normalized collision rates:
+\begin{equation}
+\text{Collision Rate} = \frac{\text{Annual Collisions}}{\text{Active Drivers}} \times 1000
+\end{equation}
+
+\subsection{Analysis Techniques}
+
+\textbf{Correlation Analysis:} I used Pearson correlation coefficients to measure linear relationships between driver populations and collision counts at three levels:
+\begin{itemize}
+    \item Overall correlation (all municipalities, all years)
+    \item Year-by-year correlation patterns
+    \item Individual municipality correlations across time
+\end{itemize}
+
+\textbf{Group Comparisons:} Mann-Whitney U tests compared collision rates between municipality groups:
+\begin{itemize}
+    \item High vs. low driver population municipalities (median split)
+    \item Urban vs. suburban/rural municipalities
+    \item Year-over-year temporal comparisons
+\end{itemize}
+
+All statistical tests used $\alpha = 0.05$ significance level. Analysis was conducted using Python with pandas, scipy, matplotlib, and seaborn libraries.

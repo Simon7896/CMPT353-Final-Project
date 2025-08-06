@@ -1,0 +1,40 @@
+\section{Appendix}
+
+\subsection{Data Summary Tables}
+
+% TODO: Add detailed data tables if needed
+
+\subsection{Additional Statistical Output}
+
+% TODO: Add supplementary statistical results
+
+\subsection{Code Repository}
+
+The complete analysis code is available in the project repository at:\\
+\texttt{/home/simon/CMPT353-Project/bc\_analysis.py}
+
+Key functions include:
+\begin{itemize}
+    \item \texttt{load\_active\_driver\_counts()}: Data loading and preprocessing
+    \item \texttt{statistical\_correlation\_analysis()}: Correlation analysis implementation  
+    \item \texttt{mann\_whitney\_analysis()}: Group comparison testing
+    \item \texttt{create\_bc\_collision\_rate\_plot()}: Visualization generation
+\end{itemize}
+
+\subsection{Data Processing Notes}
+
+\subsubsection{Municipality Name Standardization}
+Municipality names were mapped from uppercase government data format to title case for consistency:
+\begin{itemize}
+    \item 'VANCOUVER' → 'Vancouver'
+    \item 'SURREY' → 'Surrey'
+    \item 'NORTH VANCOUVER' → 'North Vancouver'
+    \item etc.
+\end{itemize}
+
+\subsubsection{Data Quality Checks}
+\begin{itemize}
+    \item All municipalities had complete data for all study years (2020-2024)
+    \item No missing values were identified in the final dataset
+    \item Driver count data was validated against provincial licensing records
+\end{itemize}

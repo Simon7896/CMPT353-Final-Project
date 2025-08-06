@@ -1,0 +1,86 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}  % Latin Modern font - better browser rendering
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{hyperref}
+\usepackage{natbib}
+\usepackage{url}
+\usepackage{listings}
+\usepackage{xcolor}
+
+% Page setup
+\geometry{margin=1in}
+
+% Reduce title spacing
+\makeatletter
+\renewcommand{\maketitle}{
+    \vspace*{-0.5in}  % Moderate reduction in top margin for title
+    \begin{center}
+        {\Large\bfseries\@title}\\[0.5em]
+        {\normalsize\@author}\\[0.3em]
+        {\normalsize\@date}
+    \end{center}
+    \vspace{0.8em}
+}
+\makeatother
+
+% Graphics path
+\graphicspath{{figures/}}
+
+% Code listing setup
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    tabsize=2
+}
+
+% Title information
+\title{Traffic Collision Analysis in BC's Lower Mainland: \\
+Driver Population vs. Collision Rate Analysis}
+\author{Simon Yu \\ 
+CMPT 353 - Computational Data Science}
+\date{August 4, 2025}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This report presents an analysis of traffic collision patterns across 20 municipalities in BC's Lower Mainland from 2020-2024. 
+Using 868,366 collision records and active driver licensing data, I investigated the relationship between driver populations 
+and collision frequencies. The analysis revealed a very strong correlation (r = 0.985) between active drivers and total collisions, 
+while collision rates per 1000 drivers varied significantly by municipality type. Urban areas showed 19\% higher collision rates 
+than suburban/rural municipalities. These findings provide data-driven insights for traffic safety resource allocation and policy development.
+\end{abstract}
+
+% Remove table of contents for shorter report
+% \tableofcontents
+% \newpage
+
+% Include sections
+\input{sections/introduction}
+\input{sections/methodology}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/project_experience}
+\input{sections/acknowledgements}
+
+% References (commented out since no citations used)
+% \bibliographystyle{plain}
+% \bibliography{references/bibliography}
+
+\end{document}
